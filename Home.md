@@ -2,7 +2,7 @@
 
 ## - 1. Estado actual del proyecto: 
 
-        **DONE:**
+        **DONE**
         o Codigo de extracción de datos de una página web mediante métodos de Web Scrapping subido en formato .py
         o Dataset resultante de la ejecución del código subido en formato .csv 
 
