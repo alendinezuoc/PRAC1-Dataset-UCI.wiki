@@ -1,0 +1,1 @@
+Este archivo .pdf contiene toda la información a cumplimentar que se pedía para la realización de la práctica. En él se encuentran las respuestas y explicaciones para cada uno de los apartados facilitados en el campus virtual para poder avanzar y completar la entrega práctica de acuerdo a lo establecido en ella.
