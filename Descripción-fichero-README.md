@@ -1,0 +1,1 @@
+El fichero README contiene la información necesaria sobre el código para entender su creación y su funcionamiento. Además, contiene el nombre de los miembros del grupo de trabajo y su implicación en el mismo, así como también un breve apartado de bibliografía consultada a la hora de la realización del trabajo
