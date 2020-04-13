@@ -1,1 +1,3 @@
 El código Python permite la recuperación y creación de un dataset en formato CSV. Se utilizan las librerías Python Requests, Pandas y BeautifulSoup. Estas librerías nos permiten realizar la recuperación del contenido web y su posterior extracción del contenido para la creación del dataset. A mayores se comprueba el fichero robots.txt, de la web UCI, para conocer sus restricciones dentro del mismo código. Posteriormente se y se modifica el user-agent predeterminado, empleado en la recuperación del código HTML, para evitar bloqueos.
+
+https://github.com/alendinezuoc/PRAC1-Dataset-UCI/blob/master/Dataset_Machine_Learning_Repository.py
