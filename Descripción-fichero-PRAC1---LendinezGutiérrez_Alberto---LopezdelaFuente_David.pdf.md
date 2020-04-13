@@ -1,3 +1,3 @@
-Este archivo .pdf contiene toda la información a cumplimentar que se pedía para la realización de la práctica. En él se encuentran las respuestas y explicaciones para cada uno de los apartados facilitados en el campus virtual para poder avanzar y completar la entrega práctica de acuerdo a lo establecido en ella.
+Este archivo .pdf contiene toda la información a cumplimentar que se pedía para la realización de la práctica. En él se encuentran las respuestas y explicaciones para cada uno de los apartados facilitados en el campus virtual para poder avanzar y completar la entrega práctica de acuerdo a lo establecido en ella. Además, se incluye un breve apartado de bibliografía consultada a la hora de la realización del trabajo.
 
 https://github.com/alendinezuoc/PRAC1-Dataset-UCI/blob/master/PRAC1%20-%20LendinezGutierrez_Alberto%20-%20LopezDeLaFuente_David.pdf
